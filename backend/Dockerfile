@@ -1,4 +1,4 @@
-FROM oven/bun:1.3.11 AS bun-runtime
+FROM oven/bun:1.3.14 AS bun-runtime
 FROM python:3.14-slim
 
 WORKDIR /app
